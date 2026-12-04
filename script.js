@@ -377,7 +377,7 @@
   }
 
   /* ---------- contact : prépare un e-mail dans la messagerie du visiteur ---------- */
-  var MAIL = 'contact.polaris.industries.1@gmail.com';
+  var MAIL = 'helvetic.dynamics.aero@gmail.com';
   var form = document.getElementById('composer'), hint = document.getElementById('composer-hint');
   form.addEventListener('change', function (e) { if (e.target.name === 'sujet') hint.textContent = T('js.hint.' + e.target.value); });
   form.addEventListener('submit', function (e) {
